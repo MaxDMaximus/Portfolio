@@ -4,14 +4,14 @@ h1 {
     font-family: Verdana, sans-serif;
 }
 h2 {
-    color: #A5CBC3;
+    color: #8bd9d8;
 }
 
 body {
     font-size: 16px;
     color: #ffffff;
     font-family: Times, Arial; /*police à utiliser*/
-    background-image: url("Background.webp"); /*mettre l'image en background*/
+    background-image: url("../images/Background.webp"); /*mettre l'image en background*/
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -19,25 +19,18 @@ body {
 
 }
 
-nav{    
-    background-image: url("baniere.webp");
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: center;
-    
-    
+.tablenav{
+    list-style: none;
+    font-size: 30px; /* Taille du texte (en pixel)*/
+    font-family: Arial, Helvetica, sans-serif; /*Police d'écriture*/
+    font-weight: 700; /*densité du texte*/
+    background-color: #003F91;
+    width : 100%;
+    text-align: center;
+    padding: 20px;
+    align-items: center;
 }
 
-#menu{
-    font-size : 25px;
-    display: flex;
-    list-style: none;
-}
 
 td{
     background-color: #f4f6f8;
@@ -46,19 +39,38 @@ td{
 
 .td1  {
     background-color: rgba(0, 0, 0, 0); /*rendre transparent le fond*/
+    text-align: center;
+    border: 2px solid black;
+
 }
 
 .td2  {
     background-color: rgba(0, 0, 0, 0); /*rendre transparent le fond*/
+    text-align: center;
+    border: 2px solid black;
+
+}
+
+.tdimg{
+    text-align: center;
+    border: 2px solid black;
+}
+
+.tablexp{
+    width: 80%;
+    align-items: center;
+    border-collapse: collapse;
 }
 
 .Annee {
     font-size: 26px;
+    text-align: center;
+    border: 2px solid black;
 
 }
 
 a {
-    color: #fc0148;
+    color: #3BF4FB;
     font-weight : bold;
     font-size: 23px;
     text-decoration: none;
@@ -70,4 +82,57 @@ a {
     margin-left: auto; 
                         /*centrer automatiquement*/
     margin-right: auto;
+    width: 50%;
+}
+
+.tableactu{
+    margin-left: auto; 
+    margin-right: auto;
+    border-spacing: 0 20px;
+    width: 50%;
+}
+
+.tractu{
+    margin-left: auto; 
+    margin-right: auto;
+
+}
+
+.tdactu{
+    margin-left: auto; 
+    margin-right: auto;
+    border: 5px solid #123c63;
+}
+
+.h2actu{
+   margin-top: 30px;
+   text-align: center;
+}
+
+.actuimg{
+    display: block;
+    margin: 0 auto;
+    margin: 0 auto 50px;
+    width: 450px;
+}
+
+.pactu{
+    margin: 0 auto 35px;
+    text-align: center;
+    width: 900px;
+    font-size: 17px;
+
+}
+
+.boutonactu{
+    display: table;
+    margin: 0 auto;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    padding: 0px 20px ;
+    background-color: #07BEB8;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 15px;
 }
