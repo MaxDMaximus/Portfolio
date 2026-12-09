@@ -19,7 +19,7 @@ body {
 
 }
 
-.tablenav{
+#tablenav{
     list-style: none;
     font-size: 30px; /* Taille du texte (en pixel)*/
     font-family: Arial, Helvetica, sans-serif; /*Police d'écriture*/
@@ -31,6 +31,9 @@ body {
     align-items: center;
 }
 
+.tdmenu{
+    width: 20%;
+}
 
 td{
     background-color: #f4f6f8;
@@ -73,8 +76,7 @@ a {
     color: #3BF4FB;
     font-weight : bold;
     font-size: 23px;
-    text-decoration: none;
-    
+    text-decoration: none;    
 }
 
 .imgcv{
@@ -135,4 +137,17 @@ a {
     font-weight: bold;
     text-align: center;
     border-radius: 15px;
+}
+
+.retourenhaut{
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 1000;
+}
+
+.retourenhaut img{
+    display: block;
+    width: 64px;
+    height: 64px;
 }
