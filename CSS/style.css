@@ -15,7 +15,7 @@ body {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    margin: 0; /*mettre la marge à 0, tout coller à gauche*/
+    margin: 10;
 
 }
 
