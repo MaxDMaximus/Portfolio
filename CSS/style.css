@@ -106,9 +106,13 @@ a {
     border: 5px solid #123c63;
 }
 
+.h1actu{
+    text-align: center;
+}
+
 .h2actu{
-   margin-top: 30px;
-   text-align: center;
+    margin-top: 30px;
+    text-align: center;
 }
 
 .actuimg{
@@ -123,6 +127,7 @@ a {
     text-align: center;
     width: 900px;
     font-size: 17px;
+    width: 90%;
 
 }
 
