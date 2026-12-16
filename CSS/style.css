@@ -69,6 +69,7 @@ td{
     font-size: 26px;
     text-align: center;
     border: 2px solid black;
+    padding: 10px;
 
 }
 
@@ -168,4 +169,17 @@ a {
 .pprojet{
     margin-top: 20px;
     margin-bottom: 30px;    
+}
+
+.thprojet{
+    font-size: 26px;
+    text-align: center;
+    border: 2px solid black;
+}
+
+.tdprojet{
+    background-color: rgba(0, 0, 0, 0); /*rendre transparent le fond*/
+    text-align: center;
+    border: 2px solid black;
+    padding: 10px;
 }
